@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Поиск рецептов</string>
+    <string name="Recept">Рецепт</string>
+    <string name="name">Название:</string>
+    <string name="callory">Калории:</string>
+    <string name="clear">Очистить</string>
+    <string name="back">Назад</string>
+    <string name="enter">Введите блюдо</string>
+    <string name="find">Найти</string>
+    <string name="history">История</string>
+    <string name="last">Последний:</string>
+</resources>
